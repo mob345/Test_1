@@ -25,3 +25,6 @@ venv/
 # Build output
 dist/
 build/
+
+# Local verification scaffolding (drivers, captured screenshots, dumped platform docs)
+.scratch/

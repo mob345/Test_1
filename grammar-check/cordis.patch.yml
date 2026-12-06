@@ -1,0 +1,3 @@
+- insert:
+    - id: grammar-check
+      name: '@local/grammar-check'

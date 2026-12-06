@@ -1,0 +1,8 @@
+# Keep plugin sources byte-stable: a Windows checkout must not rewrite line endings
+# inside the bundle that is installed from this working tree.
+grammar-check/** text=lf eol=lf
+*.mjs text=lf eol=lf
+*.md text=lf eol=lf
+*.json text=lf eol=lf
+*.yml text=lf eol=lf
+*.svg text=lf eol=lf
